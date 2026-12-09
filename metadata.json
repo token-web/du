@@ -1,0 +1,6 @@
+{
+  "name": "정원 두더지 잡기",
+  "description": "닉네임만으로 30초 동안 9개 구멍의 두더지를 잡는 따뜻한 정원 테마 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
